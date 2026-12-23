@@ -15,34 +15,61 @@ Thumbs.db
 *.swo
 *~
 
-# Security: SSH private keys and known hosts
-.ssh/id_*
-!.ssh/id_*.pub
-.ssh/deploy_key*
-!.ssh/deploy_key*.pub
-.ssh/*-id_*
-!.ssh/*-id_*.pub
-.ssh/known_hosts*
+# Security: SSH (everything except config, signers and public keys)
+.ssh/*
+!.ssh/config
+!.ssh/config.local
+!.ssh/allowed_signers
+!.ssh/*.pub
 
-# Security: CLI auth tokens and session credentials
-.config/gh/hosts.yml
-.config/glab-cli/config.yml
+# Security: Keys, tokens and credentials
+*.key
+*.pem
+*.p12
+*.pfx
+*keypair*
+*credential*
+*oauth*
+*token*
+auth.json
+hosts.yml
 .netrc
-
-# Security: Cloud and container credentials
-.aws/
-.docker/config.json
-.kube/config
-
-# Security: GPG private keys
+.npmrc
+.pypirc
+.config/glab-cli/config.yml
+.config/rclone/
+.config/sops/
 .gnupg/
 
-# Security: Shell histories (can contain passwords or tokens)
-.bash_history
-.zsh_history
+# Security: Cloud and container credentials
+.aws
+.azure
+.docker
+.kube
+
+# Security: Histories (can contain passwords or tokens)
+*_history
+*history.jsonl
 .lesshst
-.python_history
+.viminfo
 
 # Security: Environment secrets
+.env
 *.env
 .env.*
+
+# AI tools: ignore state, allow only shareable configuration
+.claude.json*
+.claude/*
+!.claude/settings.json
+.codex/
+.copilot/*
+!.copilot/skills/
+.orca*/
+
+# Local state and backups
+*.bak
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*

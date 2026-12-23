@@ -25,3 +25,7 @@
 # Include local / private git configurations if present
 [include]
 	path = ~/.gitconfig.local
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true

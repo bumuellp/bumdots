@@ -18,6 +18,16 @@
       "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
       "installedAt": "2026-09-08T20:15:20.269Z",
       "updatedAt": "2026-09-08T20:15:20.269Z"
+    },
+    "orca-cli": {
+      "source": "stablyai/orca",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/stablyai/orca.git",
+      "ref": "4bc25c26e6925c18d440acee96522eb1917e4468",
+      "skillPath": "skills/orca-cli/SKILL.md",
+      "skillFolderHash": "0e83dcfe16956ee7bb3a0ce1ae7cb515ffdacd1c",
+      "installedAt": "2026-12-10T23:37:16.847Z",
+      "updatedAt": "2026-12-10T23:37:16.847Z"
     }
   },
   "dismissed": {
